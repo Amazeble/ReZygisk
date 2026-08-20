@@ -1,5 +1,4 @@
-.clangd
-.clang-format
-.idea
-.vscode
-build
+```
+# CI/CD
+.github/
+```

@@ -27,8 +27,8 @@ jobs:
           branch: 'main'
           allowlist: bot*
 
-          remote-organization-name: 'PerformanC'
-          remote-repository-name: 'CLA-Signatures'
+          remote-organization-name: 'Amazeble'
+          remote-repository-name: 'cla-signatures'
           create-file-commit-message: 'add: file for storing CLA Signatures'
           signed-commit-message: 'add: @$contributorName to the list of signed contributors in $owner/$repo#$pullRequestNo'
           custom-allsigned-prcomment: 'All Contributors have signed the CLA. The PR is now allowed to be merged.'

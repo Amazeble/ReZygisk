@@ -20,7 +20,7 @@ jobs:
         uses: ThePedroo/contributor-assistant@v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PERSONAL_ACCESS_TOKEN: ${{ secrets.PERFORMANC_BOT_ACCESS_TOKEN }}
+          PERSONAL_ACCESS_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
         with:
           path-to-signatures: 'signatures/ReZygisk/cla.json'
           path-to-document: 'https://github.com/PerformanC/contributing/blob/main/CLA.md'
